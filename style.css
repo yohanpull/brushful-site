@@ -1,0 +1,29 @@
+@font-face{font-family:Figtree;font-weight:500;src:url(figtree-500.ttf);font-display:swap}
+@font-face{font-family:Figtree;font-weight:700;src:url(figtree-700.ttf);font-display:swap}
+@font-face{font-family:Merriweather;font-weight:700;src:url(merriweather-700.ttf);font-display:swap}
+:root{--bg:#F2F7FA;--tint:#E3E9ED;--ink:#161616;--muted:#5A6166;--track:rgba(22,22,22,.13)}
+@media(prefers-color-scheme:dark){:root{--bg:#101213;--tint:#282C2F;--ink:#F4F7F8;--muted:#A3ABB0;--track:rgba(244,247,248,.18)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Figtree,system-ui,sans-serif}
+header,main{max-width:680px;margin:0 auto;padding-inline:20px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-block:20px}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px Merriweather,Georgia,serif;text-decoration:none}
+.brand img{border-radius:12px}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none}
+nav a[aria-current]{background:var(--tint)}
+main{padding-block:24px 80px}
+h1,h2{font-family:Merriweather,Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:32px;line-height:1.25;margin:0 0 20px}
+h2{font-size:21px;line-height:1.35;margin:44px 0 10px}
+h3{font-size:17px;line-height:1.4;margin:26px 0 6px}
+p,ul{margin:0 0 14px}
+ul{padding-left:22px}
+li{margin-bottom:6px}
+li::marker{color:var(--muted)}
+a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
+.table{overflow-x:auto;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--track)}
